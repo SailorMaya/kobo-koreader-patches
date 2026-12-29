@@ -154,6 +154,8 @@ March Comes in Like a Lion – Ch.7
 - **Normal books are left alone:** a title like "3-gatsu no Lion, Vol. 1" or "The Black Swordsman" isn't changed, and neither is a title that already contains the series name.
 - Files aren't modified; only what KOReader displays changes.
 
+> **Tip: Rakuyomi downloads in your library.** Rakuyomi saves chapters in a hidden folder (`.adds/koreader/rakuyomi/downloads` on a Kobo), which KOReader's library doesn't show. To see them there, open Rakuyomi → *Settings* → **Chapter storage path** and pick a visible folder, such as a new `Rakuyomi` folder at the root of the device. Move any chapters you already downloaded into it, including the hidden `.posters` folder and each chapter's `.sdr` folder (that holds your reading progress). Rakuyomi keeps working as before.
+
 > **Chapters you already have:** KOReader remembers titles it has read before, so older chapters may keep showing "Ch.1". To refresh them, long-press the file in the library → *Refresh cached book information*, or open the chapter once.
 
 ---
