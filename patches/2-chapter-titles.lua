@@ -7,6 +7,8 @@ local logger = require("logger")
 local CHAPTERISH = {
     "^[Cc]h%.?%s*%d", "^[Cc]hapter", "^[Cc]hap%.", "^[Ee]p%.?%s*%d", "^[Ee]pisode",
     "^#%s*%d", "^%d+[%.%d]*$", "^[Oo]neshot", "^[Ee]xtra",
+    -- any single word + number, e.g. "Night 2", "Act 3", "Lesson 12.5", "Vol.1"
+    "^%a+%.?%s*%d+[%.%d]*%s*$", "^%a+%.?%s*%d+[%.%d]*%s*[:%-–]",
 }
 
 local function chapterish(title)

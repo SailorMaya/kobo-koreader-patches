@@ -150,7 +150,7 @@ March Comes in Like a Lion – Ch.7
 ```
 
 - It applies wherever KOReader shows a title: the library, history, the book's info, the reading bars and [SimpleUI](https://github.com/doctorhetfield-cmd/simpleui.koplugin).
-- It recognises titles such as `Ch.7`, `Chapter 12`, `Ep. 3`, `Episode 3`, `#5`, a bare number like `12.5`, `Oneshot` and `Extra`.
+- It recognises titles such as `Ch.7`, `Chapter 12`, `Ep. 3`, `#5`, a bare number like `12.5`, `Oneshot`, `Extra`, and any single word followed by a number, like `Night 2` or `Act 3: The Fall`.
 - **Normal books are left alone:** a title like "3-gatsu no Lion, Vol. 1" or "The Black Swordsman" isn't changed, and neither is a title that already contains the series name.
 - Files aren't modified; only what KOReader displays changes.
 
