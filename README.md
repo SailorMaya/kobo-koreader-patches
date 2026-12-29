@@ -153,3 +153,7 @@ It switches on **automatically** for manga, comics and PDFs, and stays off for n
 ## Updating KOReader
 
 User patches live outside KOReader's program files, so they survive KOReader updates. A big KOReader update can occasionally change something a patch relies on. If that happens, KOReader skips the patch and logs an error rather than crashing. Switch the patch off in *Patch management* until it has been updated.
+
+## License
+
+Copyright © 2026 SailorMaya. Licensed under the [GNU Affero General Public License v3.0](LICENSE), the same license as KOReader itself.
