@@ -12,12 +12,6 @@ A set of small [KOReader](https://github.com/koreader/koreader) user patches. To
 
 The patches are independent: install only the ones you want. They work best together, though. For example, the Manga button on the reading bars switches manga mode on and off.
 
-<p align="center">
-  <img src="images/reading-bars-2.jpg" width="45%" alt="Reading bars over a manga page: toolbar at the top, progress bar and buttons at the bottom">
-  &nbsp;
-  <img src="images/reading-bars-1.jpg" width="45%" alt="Reading bars over a light novel cover">
-</p>
-
 Tested on a **Kobo Clara Colour** (firmware 4.46) with **KOReader v2026.07.1**. They should work on any touchscreen device running a recent KOReader, but nothing else has been tried.
 
 ---
@@ -74,6 +68,17 @@ None of the patches change KOReader's own files, so removing one returns KOReade
 ### Reading bars: `2-center-tap-menu.lua`
 
 Tap the **middle of the page** (the centre third) while reading. Two bars appear around the page, which stays visible between them:
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><img src="images/reading-bars-2.jpg" alt="Reading bars open over a black-and-white manga page"></td>
+    <td align="center" width="50%"><img src="images/reading-bars-1.jpg" alt="Reading bars open over a light novel cover"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Manga</b>: page 95 of 201, bookmarked, with <i>Manga: on</i>. The chapter buttons are greyed out because this volume has no chapter list.</td>
+    <td align="center"><b>Light novel</b>: the chapter name under the title, chapter marks on the progress bar and the pages left in the chapter. <i>Back</i> is greyed out until you jump somewhere.</td>
+  </tr>
+</table>
 
 **Top bar**
 - **Library**: closes the book and returns to the library.
