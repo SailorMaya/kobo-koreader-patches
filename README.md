@@ -8,6 +8,7 @@ A set of small [KOReader](https://github.com/koreader/koreader) user patches. To
 | [`2-kobo-light-swipe.lua`](patches/2-kobo-light-swipe.lua) | **Brightness and warmth.** Drag up or down on the left side of the page for brightness, and on the right side for warmth. The light changes live as you drag. |
 | [`2-manga-pinch-zoom.lua`](patches/2-manga-pinch-zoom.lua) | **Kobo-style pinch zoom** for manga, comics and PDFs. Spread or pinch to zoom, drag to move around, and turn the page to return to the full page. |
 | [`2-manga-mode.lua`](patches/2-manga-mode.lua) | **Manga mode.** Dithering for smoother screentones, plus a full e-ink refresh every 4 pages against ghosting. It's on automatically for manga and comics. |
+| [`2-chapter-titles.lua`](patches/2-chapter-titles.lua) | **Series in chapter titles.** Downloaded chapters titled only "Ch.7" are shown as "Series – Ch.7" in the library, history and reading bars. |
 
 The patches are independent: install only the ones you want. They work best together, though. For example, the Manga button on the reading bars switches manga mode on and off.
 
@@ -138,6 +139,23 @@ Manga mode makes manga look better on e-ink:
 
 It switches on **automatically** for manga, comics and PDFs, and stays off for novels. You can switch it off or on for each book with the **Manga** button on the reading bars, and the choice is remembered per book. The normal refresh rate comes back when you close the book.
 
+### Series in chapter titles: `2-chapter-titles.lua`
+
+Manga chapters downloaded with plugins like [Rakuyomi](https://github.com/hanatsumi/rakuyomi) often carry only the chapter as their title, so your library fills up with entries called "Ch.1", "Ch.2", "Ch.1"… from different series.
+
+This patch fixes the display: when a book's title is **only a chapter or episode number** and the file also names its **series**, the title is shown as
+
+```
+March Comes in Like a Lion – Ch.7
+```
+
+- It applies wherever KOReader shows a title: the library, history, the book's info, the reading bars and [SimpleUI](https://github.com/doctorhetfield-cmd/simpleui.koplugin).
+- It recognises titles such as `Ch.7`, `Chapter 12`, `Ep. 3`, `Episode 3`, `#5`, a bare number like `12.5`, `Oneshot` and `Extra`.
+- **Normal books are left alone:** a title like "3-gatsu no Lion, Vol. 1" or "The Black Swordsman" isn't changed, and neither is a title that already contains the series name.
+- Files aren't modified; only what KOReader displays changes.
+
+> **Chapters you already have:** KOReader remembers titles it has read before, so older chapters may keep showing "Ch.1". To refresh them, long-press the file in the library → *Refresh cached book information*, or open the chapter once.
+
 ---
 
 ## Troubleshooting
@@ -149,6 +167,7 @@ It switches on **automatically** for manga, comics and PDFs, and stays off for n
 | The reading bars show "Reading menu error" | Send the message and the `center-tap-menu` lines from `crash.log` to whoever maintains your copy. |
 | Brightness drag does nothing | Make sure you're inside a book, not the library. Start the drag on the left 40% of the page, away from the very top and bottom. |
 | Pinch zoom does nothing | It only works in manga, comics and PDFs. In novels pinch changes the font size, which is intended. |
+| A chapter still shows only "Ch.1" | The file must name its series (most Rakuyomi and Suwayomi downloads do). For chapters added before the patch, refresh the cached book information (see above). |
 
 ## Updating KOReader
 
