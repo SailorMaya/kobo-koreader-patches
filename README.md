@@ -2,6 +2,8 @@
 
 A set of small [KOReader](https://github.com/koreader/koreader) user patches. Together they make reading on a Kobo, manga especially, feel more like Kobo's own reader:
 
+- **Note:** This is almost entirely made by Claude. 
+
 | Patch | What it does |
 |---|---|
 | [`2-center-tap-menu.lua`](patches/2-center-tap-menu.lua) | **Reading bars.** Tap the middle of the page to show a toolbar at the top and a panel with a progress bar at the bottom, as in the stock Kobo reader. |
