@@ -182,6 +182,10 @@ March Comes in Like a Lion – Ch.7
 
 User patches live outside KOReader's program files, so they survive KOReader updates. A big KOReader update can occasionally change something a patch relies on. If that happens, KOReader skips the patch and logs an error rather than crashing. Switch the patch off in *Patch management* until it has been updated.
 
+## Credits
+
+Made by [SailorMaya](https://github.com/SailorMaya) together with [Claude](https://claude.com/claude-code) (Anthropic), which wrote much of the code.
+
 ## License
 
 Copyright © 2026 SailorMaya. Licensed under the [GNU Affero General Public License v3.0](LICENSE), the same license as KOReader itself.
