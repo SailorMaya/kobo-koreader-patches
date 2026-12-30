@@ -70,7 +70,7 @@ local function install(ui)
                 text = string.format(_("Warmth: %d%%"), current("warmth"))
             else
                 local lo, hi = powerd.fl_min or 0, powerd.fl_max or 100
-                local pct = math.floor((current("brightness") - lo) / (hi - lo) * 100 + 0.5)
+                local pct = math.floor((current("brightness") - lo) / math.max(1, hi - lo) * 100 + 0.5)
                 text = string.format(_("Brightness: %d%%"), pct)
             end
             state = nil
