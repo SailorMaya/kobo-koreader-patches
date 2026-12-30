@@ -1,5 +1,7 @@
 # Kobo-style patches for KOReader
 
+<img src="assets/banner.png" alt="kobo-koreader-patches">
+
 A set of small [KOReader](https://github.com/koreader/koreader) user patches. Together they make reading on a Kobo, manga especially, feel more like Kobo's own reader:
 
 - **Note:** This is almost entirely made with Claude. 
